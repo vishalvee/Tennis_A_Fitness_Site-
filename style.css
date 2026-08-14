@@ -1,0 +1,739 @@
+
+@font-face{
+    font-family: myFont;
+    src: url(american_captain/American\ Captain.ttf);
+}
+/* 
+@keyframes apple{
+    from{
+        opacity: 0;
+        transform: translateX(-100px);
+
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+} */
+
+.Bio-container .biocard{
+    animation: apple 3s ease;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+
+*{
+    margin: 0%;
+    padding: 0%;
+    overflow-x: hidden;
+}
+/* ===========NAV-SECTION========= */
+
+.main-container{
+    background-color: rgb(255, 255, 255);
+    /* width: 80%; */
+    /* height: 70px; */
+    padding-top: 3%;
+    text-transform: uppercase;
+    /* margin-left: 8rem; */
+    font-family: myFont;
+    
+}
+.main-container ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    margin: 0px 160px;
+    align-items:center;
+}
+
+
+.main-container ul li a{
+    text-decoration: none;
+    color: rgb(10, 9, 9);
+    font-size: 18px;   
+}
+.main-container ul li a:hover{
+    background-color: #DBFF6B;
+}
+
+#logo{
+    color: rgb(226, 19, 19);
+    font-size: 25px;
+    padding: 0px 200px;
+}
+#logo:hover{
+    background-color: rgba(128, 0, 128, 0);
+}
+/* ============TITLE-SECTIOIN======== */
+
+.title h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: myFont;
+    margin-top: 5rem;
+    font-size: 8rem;
+    width: 100%;
+    height: 500px;
+  /* bounce-in-animation */
+    animation: ani;
+    animation-duration: 4s;
+    animation-delay: 0s;
+}
+
+
+/* =============VIDEO-SECTION=========== *
+
+/* ========LET EXPERIENCE TOGETHER============ */
+.d1{
+    width: 100%;
+    height: 24rem;
+    background-color: black;
+    color: white;
+    font-family: myFOnt;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 57px;
+    font-weight: lighter;
+    padding-left: 8rem;
+    overflow-x: hidden;
+    margin-top: 5%;
+}
+.d1 #emailid{
+border: 2px solid #DBFF6B;
+width: 300px;
+border-radius: 50px;
+background-color: #000;
+padding-left: 1rem;
+font-size: 18px;
+
+
+
+}
+#btn{
+background-color: #DBFF6B;
+border: 2px solid #DBFF6B;
+color: black;
+width: 150px;
+margin-left: 1rem;
+border-radius: 50PX;
+font-size: 14px;
+
+
+}
+/* ====================CPATCH-BIO==================== */
+.d2{
+    display: flex;
+    flex-direction: column;
+    margin-left: 25rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.d2 #email-feild{
+    display: flex;
+    height: 60px;
+    margin-top: 1rem;
+    border-radius: 5px;
+    
+}
+.coatch-bio {
+   
+  display: flex;
+   width: 100%;
+   margin-top: 8rem;
+   margin-left: 8rem;
+   
+}
+.coatch-bio h1{
+    font-family: myFont;
+    font-size: 55px;
+}
+.explore-btn #explorebtn{
+background-color:#DBFF6B ;
+border: 2px solid #DBFF6B;
+color: rgba(0, 0, 0, 0.768);
+width: 220px;
+margin-top: 5%;
+margin-left:45rem;
+border-radius: 50PX;
+font-size: 18px;
+height: 60px;
+text-transform: uppercase;
+}
+
+/* -----------Bio-Section------------- */
+
+.Bio-container{
+display: flex;
+justify-content: center;
+margin-top: 3%;
+flex-wrap: wrap;
+}
+.Bio-container .biocard{
+width: 550px;
+height: 834px;
+background-color: #e7e2e200;
+flex-wrap: wrap;
+overflow: hidden;
+border-radius: 8px;
+margin: 20px;
+padding: 20px;
+
+
+}
+
+.Bio-container .biocard img{
+width: 100%;
+height: 535px;
+border-radius: 60px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.40);
+}
+.Bio-container .biocard .Bio-content{
+padding: 18px;
+padding-bottom: 30px;
+
+}
+.biocard .Bio-content h3{
+font-size: 35px;
+margin-top: 2%;
+overflow: hidden;
+}
+.biocard p{
+margin-bottom: 56px;
+margin-top: 2%;
+}
+.Bio-content .btn{
+text-decoration: none;
+border: 1px solid #2d2d2d88;
+color: black;
+border-radius: 50PX;
+font-size: 20px;
+padding:20px 40px;
+
+}
+
+/* ------------------------------------------------------------------------- */
+/* -----------our-location-section---------- */
+
+.locations {
+display: flex; /* Flexbox layout for text and images */
+justify-content: space-between; /* Space between text and images */
+align-items: center; /* Vertically center the content */
+padding: 40px; /* Add some spacing around the section */
+height: 80vh; /* Full viewport height */
+background-image: url(./Project-Img/location-bg.jpg);
+margin-top: 4%;
+color: #fff;
+
+}
+
+/* Text Section */
+.content {
+flex: 1; /* Take one part of the flexbox */
+max-width: 40%; /* Restrict the width of the text content */
+text-align: left;
+margin-left: 8rem;
+
+}
+
+.content h2 {
+font-size: 4rem;
+margin-bottom: 20px;
+overflow: hidden;
+}
+
+.content p {
+font-size: 20px;
+margin-bottom: 20px;
+text-align: justify;
+margin-right: 15%;
+}
+
+.content button {
+background-color: #DBFF6B;
+color: #000;
+text-decoration: none;
+border: 1px solid #DBFF6B;
+border-radius: 50PX;
+font-size: 20px;
+padding:20px 40px;
+margin-top: 13px;
+}
+
+/* Images Section */
+.cards {
+flex: 1; /* Take one part of the flexbox */
+display: grid; /* Use CSS Grid layout */
+grid-template-columns: repeat(2, 1fr); /* Two columns of equal width */
+gap: 20px; /* Space between the grid items */
+margin-right: 8rem;
+}
+
+
+.card {
+    padding: 3px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: 0px;
+
+}
+
+.card img {
+width: 100%;
+max-width: 350px; /* Restrict image size */
+border-radius: 30px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+margin: 10px 0 5px;
+font-size: 1rem;
+overflow: hidden;
+}
+
+.card p {
+font-size: 0.9rem;
+color: #ccc;
+}
+/* --------------------Faq-section--------------- */
+.faq-section{
+height: 80vh;
+background-color: #000;
+color: #fff;
+display: flex;
+align-items: center;
+}
+.faq-left{
+margin-left: 10rem;
+}
+.faq-left #faq-heading{
+text-transform: uppercase;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-size: 50px;
+overflow: hidden;
+}
+#email{
+color: #DBFF6B;
+
+}
+#faq-lines{
+margin-top: 4%;
+font-size:20px;
+margin-right: 4rem;
+color: rgb(252, 252, 252);
+}
+.faq-right{
+   
+    /* line-height: 50px; */
+    width:40%;
+    margin-left: 5%;
+}
+#faq-list #faq-list-item:hover{
+color: #DBFF6B;
+}
+#hr-line{
+border: 0.1px solid #DBFF6B;
+
+}
+
+/* -----------------Join-Camp-Section---------------- */
+.camp-section{
+margin-top: 4%;
+
+height: auto;
+}
+
+.title2{
+    display: flex;
+    justify-content: center;
+    font-family: myFont;
+    margin-top: 5rem;
+    text-align: center;
+    /* animation: zoomin 2s ease-in-out; */
+}
+.title2 h1{
+    font-size: 9rem;
+}
+
+/* @keyframes zoomin{
+    0%{
+        transform: scale(0.2);
+        opacity: .5;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+
+    } */
+
+.camp-bg{
+    width: 100%;
+    height: auto;
+    margin-bottom: 2.3%;
+    overflow: hidden;
+    margin-top: -80px;
+    z-index: -1;
+    position: relative;
+    /* animation: zoom 2s ease-in-out; */
+}
+/* @keyframes zoom{
+    0%{
+        transform: scale(0.3);
+        opacity: .5;
+    }
+    100%{
+        transform: scale(2);
+        opacity: 1;
+
+    }
+} */
+.camp-bg img{
+border-radius: 50px;
+width: 70%;
+margin-left: 15%;
+height: 550px;
+}
+a.join-btn{
+text-decoration: none;
+border: 1px solid #2d2d2d88;
+color: rgba(0, 0, 0, 0.823);
+border-radius: 50PX;
+font-size: 20px;
+padding:20px ;
+margin-bottom: 5rem;
+display: flex;
+margin-left: 14rem;
+margin-right: 14rem;
+justify-content: center;
+text-align: center;
+text-transform: uppercase;
+
+}
+a.join-btn:hover{
+background-color:#c9c7c72e; 
+}
+
+/* ------------------Contact-Form------------------- */
+.contact1{
+/* background-color: olivedrab; */
+overflow: hidden;
+flex-wrap: wrap;
+height: 500px;
+margin-left: 8rem;
+margin-right: 8rem;
+margin-top: 3rem;
+}
+.g1{
+display: flex;
+color: rgb(0, 0, 0);
+justify-content: space-between;
+
+}
+.t1{
+color: red;
+text-transform: uppercase;
+color: #000;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 12px;
+}
+#pera1{
+font-size: 15px;
+margin-top: 5%;
+}
+/* .t2 ul {
+display: flex;
+
+color: palevioletred;
+background-color: antiquewhite;
+padding: 10px;
+} */
+.t2 ul li{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    padding-top: 3%;
+    text-transform: uppercase;
+    margin-left: 1rem;
+    font-family: myFont;
+    padding: 0px 20px;
+    list-style: none;
+    
+}
+.t2 ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    margin: 0px 20px;
+    align-items:center;
+}
+
+
+.t2 ul li a{
+    text-decoration: none;
+    color: rgb(10, 9, 9);
+    font-size: 18px;   
+}
+.t2 ul li:hover{
+    background-color: #DBFF6B;
+    cursor: pointer;
+    
+}
+
+.g3{
+color: rgb(19, 19, 17);
+margin-top: 4%;
+display: flex;
+margin-bottom: 4rem;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.t3{
+margin-right: 40px;
+text-transform: uppercase;
+}
+.t4{
+display: flex;
+height: 60px;
+margin-top: 5%;
+}
+.t4 #email-feild{
+border: 1px solid #3838387c;
+width: 300px;
+border-radius: 50px;
+background-color: #00000000;
+padding-left: 1rem;
+font-size: 18px;
+}
+.t4 .btn{
+background-color: #DBFF6B;
+border: 2px solid #DBFF6B;
+color: black;
+width: 150px;
+margin-left: 1rem;
+border-radius: 50PX;
+font-size: 16px;
+padding: 18px 0px;
+text-align: center;
+text-decoration: none;
+overflow: hidden;
+}
+
+
+.g4{
+margin-top:3rem;
+}
+.t3 h2{
+margin-right: 15%;
+font-size: 45px;
+margin-top: 5%;
+letter-spacing: -3px;
+
+}
+.t5{
+display: flex;
+}
+.t5 a{
+padding: 0px 20px;
+color: gray;
+}
+
+/* custom-scroll-bar */
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(#08960d,#DBFF6B);
+    border-radius: 15px;
+}
+::-webkit-scrollbar-track{
+    background:linear-gradient(rgb(224, 214, 214),rgb(218, 207, 207));
+}
+
+/*--------------------- For Responsive -------------------*/
+
+@media (max-width: 768px) {
+               
+/* ----Top-heading------ */
+.title h1 {
+    display: inline-block;
+    align-items: center;
+    font-family: myFont;
+    margin-top: 2rem;
+    font-size: 4.5rem;
+    width: 100%;
+    text-align: center;
+    height: 500px;
+    /* animation: ani;
+    animation-duration: 4s;
+    animation-delay: 0s; */
+}
+
+.d1 {
+    font-family: myFOnt;
+    display:inline-block;
+    justify-content: center;
+    font-size: 50px;
+    font-weight: lighter;
+    padding-left: 1rem;
+    overflow-x: hidden;
+    margin-top: 5%;
+}
+
+.d1 #emailid{
+    border: 2px solid #DBFF6B;
+    width:100%;
+    border-radius: 50px;
+    background-color: #000;
+    padding: 1rem 0px;
+    font-size: 18px;
+    
+    }
+    .d2 #email-feild {
+        height: 75px;
+        margin-top: 1rem;
+        margin-bottom: 0rem;
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+    }
+    #btn{
+    background-color: #DBFF6B;
+    border: 2px solid #DBFF6B;
+    color: black;
+    width: 100%;
+    padding: 1rem 8rem;
+    margin-left: 0rem;
+    border-radius: 50PX;
+    margin-top: 1rem;
+    font-size: 14px;
+    }
+
+    .slide-right {
+        animation: none;
+        color: rgb(255, 255, 255);
+    }
+    .d2 {
+        margin-left: 0rem;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        animation: none;
+    }
+    /* ---=CPATCH-BIO=--- */
+    .coatch-bio {
+        display: flex;
+        margin-top: 4rem;
+        margin-left: 0rem;
+        flex-wrap: wrap;
+    }
+      .coatch-bio h1{
+          font-family: myFont;
+          font-size: 4rem;
+      }
+
+      .explore-btn #explorebtn{
+        background-color:#DBFF6B ;
+        border: 2px solid #DBFF6B;
+        color: rgba(0, 0, 0, 0.768);
+        width: 220px;
+        margin-top: 1%;
+        margin-left:0rem;
+        border-radius: 50PX;
+        font-size: 18px;
+        height: 60px;
+        text-transform: uppercase;
+        }
+/* this section of footer */
+.contact1 {
+          
+    /* background-color: olivedrab; */
+flex-wrap: wrap;
+margin-left: 1rem;
+margin-right: 1rem;
+margin-top: 3rem;
+overflow:scroll;
+}
+
+.contact1 #First-h2{
+/* color: red; */
+font-size: 1.5rem;
+
+}
+.contact1 #pera1{
+/* color: blue; */
+margin-right: 25%;
+text-transform: capitalize;
+}
+
+.t2 ul {
+list-style: none;
+display: flex;
+flex-direction: row;
+width:100%;
+margin: 0px;
+
+}
+
+.t2 ul li {
+background-color: rgb(255, 255, 255);
+width: 100%;
+padding-top: 3%;
+text-transform: uppercase;
+margin-left: 0rem; 
+font-family: myFont;
+padding: 0px 0px;
+list-style: none;
+}
+.g1 {
+display: flex;
+color: rgb(0, 0, 0);
+flex-wrap: wrap;
+flex-direction: column;
+}
+
+.g3 {
+color: rgb(19, 19, 17);
+margin-top: 4rem;
+display: inline; 
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.t3 h2{
+/* color: red; */
+margin-top: 5rem;
+font-size: 40px;
+font-weight: 600;
+}
+.t3 p{
+text-transform: capitalize;
+}
+.t4{
+display: inline;
+}
+.t4 #email-feild {
+border: 1px solid #3838387c;
+width: 300px;
+height: 50px;
+border-radius: 50px;
+background-color: #00000000;
+padding-left: 1rem;
+font-size: 18px;
+}
+.t4 .btn {
+background-color: #DBFF6B;
+border: 2px solid #DBFF6B;
+color: black;
+border-radius: 50PX;
+font-size: 16px;
+padding: 18px -2px;
+text-align: center;
+width: 95%;
+margin: 17px 0px;
+
+}
+}

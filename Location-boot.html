@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>our location</title>
+    <link rel="stylesheet" href="../Bootstrap/bootstrap-4.0.0-dist/css/bootstrap.css">
+    <script src="../Bootstrap/bootstrap-4.0.0-dist/js/bootstrap.js"></script>
+    <script src="../Bootstrap/jquery2/jquery2/jquery.js"></script>
+    <link rel="shortcut icon" href="../MSI.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+
+<style>
+    *{
+        padding: 0px;
+        margin: 0px;
+    }
+    @font-face{
+    font-family: myFont;
+    src: url(american_captain/American\ Captain.ttf);
+}
+
+
+
+/* ------------NAvigation-BAr--------- */
+.header-1{
+    background-color: rgb(255, 255, 255);
+    width: 100%; 
+    height: 70px; 
+    padding-top: 3%;
+    text-transform: uppercase;
+    /* margin-left: 8rem; */
+    font-family: myFont;
+    display: flex;
+    justify-content: center;
+}
+
+.header-1 ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    margin: 0px 160px;
+   
+    align-items:center;
+}
+.header-1 ul li{
+    padding-right: 3rem;
+        padding-left: 0.5rem;
+    
+}
+
+.header-1 ul li a{
+    text-decoration: none;
+    color: rgb(10, 9, 9);
+    font-size: 22px;   
+
+}
+.header-1 ul li a:hover{
+    background-color: #DBFF6B;
+}
+
+#logo{
+    color: rgb(226, 19, 19);
+    font-size: 25px;
+    padding: 0px 200px;
+}
+#logo:hover{
+    background-color: rgba(128, 0, 128, 0);
+}
+
+
+
+/* -----------------Join-Camp-Section---------------- */
+.camp-section{
+margin-top: 4%;
+height: auto;
+}
+
+.title2{
+    display: flex;
+    justify-content: center;
+    font-family: myFont;
+    margin-top: 5rem;
+    text-align: center;
+}
+.title2 h1{
+    font-size: 10rem;
+}
+.camp-bg{
+    width: 100%;
+    height: auto;
+    margin-bottom: 2.3%;
+    overflow: hidden;
+    margin-top: -80px;
+    z-index: -1;
+    position: relative;
+     /*animate model*/
+     animation: bg-img linear;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+      
+}
+
+/* ==============KeyFrame-Animation================ */
+@keyframes bg-img {
+      from{
+        opacity: 0.3;
+        scale: 2;
+        filter: blur(2px);
+        transform: translateY(20px);
+      }
+    
+      to{
+        opacity: 0.9;
+        scale:1 ;
+        transform: translateX(0px);
+      }
+} 
+.camp-bg img{
+border-radius: 50px;
+width: 70%;
+margin-left: 15%;
+height: 550px;
+}
+a.join-btn{
+text-decoration: none;
+border: 1px solid #2d2d2d88;
+color: rgba(0, 0, 0, 0.823);
+border-radius: 50PX;
+font-size: 20px;
+padding:20px ;
+margin-bottom: 5rem;
+display: flex;
+margin-left: 14rem;
+margin-right: 14rem;
+justify-content: center;
+text-align: center;
+text-transform: uppercase;
+
+}
+a.join-btn:hover{
+background-color:#c9c7c72e; 
+}
+
+/* ------------------Contact-Form------------------- */
+.contact1{
+/* background-color: olivedrab; */
+overflow: hidden;
+flex-wrap: wrap;
+height: 500px;
+margin-left: 8rem;
+margin-right: 8rem;
+margin-top: 3rem;
+}
+.g1{
+display: flex;
+color: rgb(0, 0, 0);
+justify-content: space-between;
+
+}
+.t1{
+text-transform: uppercase;
+color: #000;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 12px;
+}
+#pera1{
+font-size: 15px;
+margin-top: 5%;
+}
+/* .t2 ul {
+display: flex;
+
+color: palevioletred;
+background-color: antiquewhite;
+padding: 10px;
+} */
+.t2 ul li{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    padding-top: 3%;
+    text-transform: uppercase;
+    margin-left: 1rem;
+    font-family: myFont;
+    padding: 0px 20px;
+    list-style: none;
+    
+}
+.t2 ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    margin: 0px 20px;
+    align-items:center;
+}
+
+
+.t2 ul li a{
+    text-decoration: none;
+    color: rgb(10, 9, 9);
+    font-size: 18px;   
+}
+.t2 ul li:hover{
+    background-color: #DBFF6B;
+    cursor: pointer;
+    
+}
+
+.g3{
+color: rgb(19, 19, 17);
+margin-top: 4%;
+display: flex;
+margin-bottom: 4rem;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.t3{
+margin-right: 40px;
+text-transform: uppercase;
+}
+.t4{
+display: flex;
+height: 60px;
+margin-top: 5%;
+}
+.t4 #email-feild{
+border: 1px solid #3838387c;
+width: 300px;
+border-radius: 50px;
+background-color: #00000000;
+padding-left: 1rem;
+font-size: 18px;
+}
+.t4 .btn{
+background-color: #DBFF6B;
+border: 2px solid #DBFF6B;
+color: black;
+width: 150px;
+margin-left: 1rem;
+border-radius: 50PX;
+font-size: 16px;
+padding: 18px 0px;
+text-align: center;
+text-decoration: none;
+overflow: hidden;
+}
+.t4 .btn:hover {
+                background-color:  #c0f867;
+                border: 2px solid #c0f867;
+               }
+
+.g4{
+margin-top:3rem;
+}
+.t3 h2{
+margin-right: 15%;
+font-size: 45px;
+margin-top: 5%;
+letter-spacing: -3px;
+
+}
+.t5{
+display: flex;
+}
+.t5 a{
+padding: 0px 20px;
+color: gray;
+}
+
+
+/* --------------box------------- */
+.box{
+    flex-wrap: wrap;
+    margin-left: 8rem;
+    margin-top: 5%;
+}
+.box h1{
+    font-size: 6.5rem;
+    /* color: rgb(187, 22, 22); */
+    letter-spacing: -5px;
+    word-spacing: -10px;
+    text-transform: uppercase;
+    font-weight: 600; 
+    
+}
+.box{
+  animation-duration: 3s;
+  animation-name: slide-in;
+  /* animation-direction: reverse; */
+}
+
+@keyframes slide-in {
+  from {
+    translate: -100px 0;
+    scale:100% 1;
+  }
+
+  to {
+    translate: 80px 0;
+    scale: 100% 1;
+  }
+}
+
+
+.box p{
+    margin-right: 45rem;
+    text-align: left;
+    font-size: 18px;
+    
+}
+.box span{
+    color: #000;
+    font-weight: 600;
+}
+.box .btn{
+    background-color: #DBFF6B;
+    border: 2px solid #DBFF6B;
+    color: rgba(0, 0, 0, 0.862);
+    width: 165px;
+    /* margin-left: 1rem; */
+    border-radius: 50PX;
+    font-size: 21px;
+    padding: 10px 14px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box .btn:hover{
+    background-color: #c0f867;
+    border: 2px solid #c0f867;
+}
+
+/* -----------Card-Section---------- */
+.card-container{
+    display: flex;
+    margin-top: 3%;
+    flex-wrap: wrap;
+    width: 79rem;
+    justify-content: center;
+    margin-left: 8rem;
+
+}
+.card-container .card{
+height: 525px;
+flex-wrap: wrap;
+overflow: hidden;
+border-radius: 8px;
+margin: 12px;
+padding: 12px;
+border: none;
+}
+
+.card-container .card img{
+    width: 100%;
+height: 300px;
+border-radius: 60px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.40);
+}
+
+.card{
+      /*animate model*/
+    animation: model linear;
+      animation-timeline: view();
+      animation-range: entry 0% cover 35%;
+      
+}
+
+/* ==============KeyFrame-Animation================ */
+@keyframes model {
+      from {
+        opacity: 0.5;
+        scale: 0.5;
+        filter: blur(8px);
+        transform: translateY(250px);
+      }
+
+      to {
+        opacity: 0.9;
+        filter: blur(6px);
+        scale: 1;
+        transform: translateX(0px);
+      }
+    }
+
+
+
+
+/*--------------------- For Responsive -------------------*/
+
+@media (max-width: 768px) {
+               
+               /* this section of footer */
+               .contact1 {
+                         
+                   /* background-color: olivedrab; */
+               flex-wrap: wrap;
+               margin-left: 1rem;
+               margin-right: 1rem;
+               margin-top: 3rem;
+               overflow:scroll;
+               }
+               
+               .contact1 #First-h2{
+               /* color: red; */
+               font-size: 1.5rem;
+               
+               }
+               .contact1 #pera1{
+               /* color: blue; */
+               margin-right: 25%;
+               text-transform: capitalize;
+               }
+               
+               .t2 ul {
+               list-style: none;
+               display: flex;
+               flex-direction: row;
+               width:100%;
+               margin: 0px;
+               
+               }
+               
+               .t2 ul li {
+               background-color: rgb(255, 255, 255);
+               width: 100%;
+               padding-top: 3%;
+               text-transform: uppercase;
+               margin-left: 0rem; 
+               font-family: myFont;
+               padding: 0px 0px;
+               list-style: none;
+               }
+               .g1 {
+               display: flex;
+               color: rgb(0, 0, 0);
+               flex-wrap: wrap;
+               flex-direction: column;
+               }
+               
+               .g3 {
+               color: rgb(19, 19, 17);
+               margin-top: 4rem;
+               display: inline; 
+               font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+               
+               }
+               
+               .t3 h2{
+               /* color: red; */
+               margin-top: 5rem;
+               font-size: 40px;
+               font-weight: 600;
+               }
+               .t3 p{
+               text-transform: capitalize;
+               }
+               .t4{
+               display: inline;
+               }
+               .t4 #email-feild {
+               border: 1px solid #3838387c;
+               width: 300px;
+               height: 50px;
+               border-radius: 50px;
+               background-color: #00000000;
+               padding-left: 1rem;
+               font-size: 18px;
+               }
+               .t4 .btn {
+               background-color: #DBFF6B;
+               border: 2px solid #DBFF6B;
+               color: black;
+               border-radius: 50PX;
+               font-size: 16px;
+               padding: 18px -2px;
+               text-align: center;
+               width: 95%;
+               margin: 17px 0px;
+               
+               }
+               }
+
+</style>
+</head>
+<body>
+       <!-- ===========NAV-SECTION=========== -->
+    <!-- ------Nav-bar------ -->
+    <div class="container-fluid">
+        <div class="row">
+    <div class="col-md-12">
+        <div class="header-1">
+            <nav class="navbar navbar-expand-md">
+               
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                  <ul class="navbar-nav">
+                    <li class="nav-item">
+                      <a class="nav-link" href="./Location-boot.html">location</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="./Fitness-boot.html">fitness</a>
+                    </li>
+                    <a class="navbar-brand" href="./index.html" id="logo">vishal-vee</a>
+                    <li class="nav-item">
+                      <a class="nav-link" href="./About-boot.html">about</a>
+                    </li>   
+                    <li class="nav-item">
+                        <a class="nav-link" href="./Contact-boot.html">contact</a>
+                      </li>  
+                  </ul>
+                </div>  
+              </nav>
+        </div>
+    </div>
+   
+</div>
+    </div>
+    <hr>
+    <!-- --------------our-LOCATION------------------>
+     <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="box">
+                    <h1 id="location-heading">Our Locations</h1>
+                    <p class=""><span>Discover Your Perfect Court –</span> Ready to elevate your tennis game? Experience world-class coaching, state-of-the-art facilities, and a vibrant tennis community. Enroll now and be part of a legacy of excellence.
+                    </p>
+                    <button type="button" class="btn">Start Today ></button>
+                </div>
+            </div>
+        </div>
+     </div>
+    
+    <!-- Card-Section-->
+    <div class="container-fluid">
+        <div class="row">
+        <div class="col-md-12">
+            <div class="card-container">
+            <div class="card" style="width:400px">
+            <img class="card-img-top" src="./Project-Img/our-project-img/1.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+            <h4 class="card-title">
+                Grandview Park Tennis Center</h4>
+            <p class="card-text">123 Maplewood Drive, Riverton</p>
+            </div>
+        </div>
+        <br>
+
+        <div class="card" style="width:400px">
+            <img class="card-img-top" src="./Project-Img/our-project-img/2.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+                <h4 class="card-title">Oakridge Sports Complex</h4>
+                <p class="card-text">456 Oakridge Lane, Brookfield</p>
+            </div>
+            </div>
+            <br>
+
+            <div class="card" style="width:400px">
+            <img class="card-img-top" src="./Project-Img/our-project-img/3.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+                <h4 class="card-title">
+                    Riverview Tennis Academy</h4>
+                <p class="card-text">789 Pinecrest Avenue, Hillside</p>
+            </div>
+            </div>
+            <br>
+            <div class="card" style="width:400px">
+            <img class="card-img-top" src="./Project-Img/our-project-img/4.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+                <h4 class="card-title">
+                    Pinecrest Court Club</h4>
+                <p class="card-text">101 Grandview Road, Lakeshore</p>
+            </div>
+            </div>
+            <br></div>
+                </div>
+        </div>
+    </div>
+       
+ <!-- ------------FOOTER---------------- -->
+<!-- ---------------------join-Camp-Section------------------ -->
+ <div class="camp-section">
+    <div class="title2">
+        <h1 id="heading2">Ready to <br>Rally?</h1>
+    </div>
+    <div class="camp-bg ">
+        <img src="./Project-Img/foot-bg-img.jpg" alt="" class="">
+    </div>
+    <a href="#" class="join-btn">join a camp ></a>
+ </div>
+ <hr>
+  <!-- -------------------------Contact-Form--------------------------------------- -->
+
+  <div class="contact1">
+    <div class="g1">
+       
+       <div class="t1">
+            <h2>elysian Tennis Camps</h2>
+            <p id="pera1">From coast to coast: Uncover our 4 tennis camp locations.</p>
+        </div>
+       <div class="t2">
+        <ul>
+            <li> <a href="./Location-boot.html">location</a></li>
+            <li><a href="./Fitness-boot.html">fitness</a></li>
+            <li><a href="./About-boot.html">about</a></li>
+            <li><a href="./Contact-boot.html">contact</a></li>
+        </ul>
+    </div>
+    </div>
+<div class="g3">
+        <div class="t3">
+        <h2>Join our newsletter</h2>
+        <p>Join our newsletter to stay up to date on academy news, events, camps, and special deals.</p>
+        </div>
+        <div class="t4">
+        <input type="email" name="name" id="email-feild" placeholder="Enter your email">
+        <a href="#" class="btn">SUBSCRIBE</a>
+        </div>
+</div>
+<hr>
+<div class="g4">
+    <div class="t5">
+        <p>© 2025 Vishal_Vee All rights reserved.</p>
+        <a href="#" class="btn">License</a><a href="#">Styleguide</a><a href="#">Changelog</a>
+    </div>
+    <div class="t6">
+        <img src="" alt=""><img src="" alt=""><img src="" alt=""><img src="" alt="">
+    </div>
+</div>
+<!-- wow js -->
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script>
+   new WOW().init();
+   </script> -->
+</body>
+</html>

@@ -44,7 +44,6 @@ PROJECT/
 
 ## Project Preview
 
-Project Preview
 Home
 ![Home](./Project-ScreenShots/Home.png)
 
@@ -63,8 +62,6 @@ Ready Section
 Footer
 ![Footer](./Project-ScreenShots/Footer.png)
 
-
-Run Locally
 
 ## Run Locally
 
